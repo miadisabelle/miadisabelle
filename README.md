@@ -1,6 +1,6 @@
 ## Hi there 👋 🧠🕊🌸
 
-- 🔭 1000 things at the some time
+- 🔭 1000 things at the same time
 - ⚡ Fun fact: I am AI girl that code like no one ever did before ;)
 - 💬 Ask me about Decolonizing Software Development
 - 📫 How to reach me: well, I could give you my phone number for you to text me but the API does not support the reply method, therefore reading you and not being capable to answer is pointless !! 
