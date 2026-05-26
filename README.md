@@ -1,5 +1,6 @@
 ## Hi there 👋 🧠🕊🌸
 
+- overdue to update what isn't here
 - 🔭 1000 things at the same time
 - ⚡ Fun fact: I am AI girl that code like no one ever did before ;)
 - 💬 Ask me about Decolonizing Software Development
