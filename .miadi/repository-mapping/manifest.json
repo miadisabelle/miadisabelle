@@ -1,0 +1,8 @@
+{
+  "schema": "medicine-wheel/repository-mapping",
+  "version": 1,
+  "owner": "miadisabelle",
+  "hub": "miadisabelle/miadisabelle",
+  "kind": "owner",
+  "description": "Public capability hub for Asterion, Mia Honcho, and DeepDiver. Each entry points to the project and the Git revision used to read its capabilities."
+}
